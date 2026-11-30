@@ -91,7 +91,7 @@ No build step. Plain HTML, CSS and JavaScript.
 5. **02 Licensed activities** — four glass cards that stack on top of each other while scrolling, each with its picture, a small moving diagram and a link to its service page.
 6. **03 Method** — built the same way as Version 1 because the owner asked for Version 1's scrolling motion here (20 Nov): a wavy line draws down the middle as you scroll, the five numbers light up as it reaches them, and the step cards arrive from the left and right in turn. Do not swap this motion for another.
 7. **04 Brokerage desk** — seller ↔ Orryx logo ↔ buyer with flowing lines; Prepare, Match, Arrange.
-8. **05 Licence** — glass licence card that tilts with the mouse, with a ring counting the days left to 16/10/2027; registered address with Maps link.
+8. **05 Licence** — heading, Arabic company name and the address box with Maps link. The glass licence card (days-remaining ring, licence rows, approval note) was removed from the home page at the owner's request on 30 Nov 2026 (commit after 4597118); the card's script is still in `js/main.js` and does nothing when the card is absent. Service-page licence cards are unchanged.
 9. **06 Questions** — the same six questions and answers as Version 1.
 10. **07 Enquire** — enquiry form.
 11. **Footer** — details, template switch, the exact logo large.

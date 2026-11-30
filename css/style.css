@@ -323,7 +323,7 @@ html[data-theme="ember"] .theme-dot[data-set-theme="ember"]{border-color:var(--i
 .scope{text-align:center;margin-top:30px;font-size:14px;color:var(--muted)}
 
 /* ---------- licence ---------- */
-.licence-grid{display:grid;grid-template-columns:1fr minmax(320px,480px);gap:clamp(30px,6vw,90px);align-items:center}
+.licence-grid{display:grid;grid-template-columns:minmax(0,760px);gap:clamp(30px,6vw,90px);align-items:center}
 .ar{font-family:'Noto Kufi Arabic',sans-serif;font-size:20px;margin-top:24px;color:var(--accent-text);text-align:left}
 .addr{margin-top:30px;padding:0;display:grid;grid-template-columns:minmax(130px,230px) 1fr;overflow:hidden;max-width:560px}
 .addr .shot{border-radius:0;min-height:160px}
