@@ -322,25 +322,8 @@ html[data-theme="ember"] .theme-dot[data-set-theme="ember"]{border-color:var(--i
 .abc-card p{color:var(--muted);font-size:15.5px}
 .scope{text-align:center;margin-top:30px;font-size:14px;color:var(--muted)}
 .broker .head .lead{margin-inline:auto;max-width:62ch}
-/* M&A: anonymous current mandate */
-.case{margin-top:22px;padding:clamp(24px,3vw,40px)}
-.case-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.case-head small{font-family:var(--f-display);font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint)}
-.case-live{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-text,var(--accent))}
-.case-live i{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 var(--accent);animation:casePulse 2s ease-out infinite}
-@keyframes casePulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 70%,transparent)}100%{box-shadow:0 0 0 14px transparent}}
-.case h3{font-family:var(--f-display);font-weight:800;font-size:clamp(22px,2.4vw,34px);line-height:1.15;letter-spacing:-.02em;margin:16px 0 22px;max-width:30ch}
-.case-facts{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:0;border-top:1px solid var(--edge)}
-.case-facts>div{padding:16px 18px 4px 0;border-right:1px solid var(--edge);margin-right:18px}
-.case-facts>div:last-child{border-right:0;margin-right:0}
-.case-facts dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
-.case-facts dd{margin:0;font-weight:600;font-size:15px;line-height:1.4}
-.case .fine{margin-top:18px}
 @media (max-width:1180px){
   .abc{grid-template-columns:repeat(2,1fr)}
-  .case-facts{grid-template-columns:repeat(2,1fr)}
-  .case-facts>div{border-right:0;margin-right:0;border-bottom:1px solid var(--edge);padding-bottom:14px}
-  .case-facts>div:last-child{border-bottom:0}
 }
 
 /* ---------- licence ---------- */
@@ -464,7 +447,6 @@ html[data-theme="ember"] .theme-dot[data-set-theme="ember"]{border-color:var(--i
   .party p,.party.right p{margin-inline:auto}.party.right{text-align:center}
   .bridge{height:150px}.bridge>svg{display:none}
   .abc{grid-template-columns:1fr}
-  .case-facts{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr 1fr}
   .scroll-cue{display:none}
   /* phones and tablets held upright: the picture sits at the top, the words start below it */

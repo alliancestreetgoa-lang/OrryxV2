@@ -8,7 +8,7 @@ Raise CSS_V / JS_V when css/style.css or js/page.js change, so browsers load the
 """
 import os, re, html
 
-CSS_V, JS_V = 27, 4
+CSS_V, JS_V = 28, 4
 VB = '312 173 1157 616'          # logo box, from tools/logo-meta.json
 ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 TICK = '<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>'
@@ -118,7 +118,7 @@ PAGES = [
         faq_title='Mergers and acquisitions, answered plainly.',
         faqs=[
             ('What does Orryx do in a merger or acquisition?', 'Orryx arranges the sale and purchase of companies. It prepares the company for sale, finds and introduces buyers or sellers, helps the two sides reach terms and coordinates due diligence and the steps through to completion.'),
-            ('Who does Orryx act for?', 'Orryx works as the intermediary between the seller and the buyer, and both sides know this role from the start. Its current mandate is the sale of a German IT services company to a strategic buyer group; names and figures are confidential.'),
+            ('Who does Orryx act for?', 'Orryx works as the intermediary between the seller and the buyer, and both sides know this role from the start.'),
             ("Who is Orryx's business brokerage for?", 'For sellers who own small and medium sized businesses or professional practices, and for buyers: entrepreneurs and investors looking to acquire an established business.'),
             ('Does Orryx broker real estate?', 'No. The licensed activity (7490.02, business licence 2538901.01, Meydan Free Zone, Dubai) covers arranging the purchase and sale of small and medium sized businesses, including professional practices. It does not include real estate brokerage.'),
         ],
