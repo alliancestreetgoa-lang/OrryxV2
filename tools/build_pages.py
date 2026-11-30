@@ -8,7 +8,7 @@ Raise CSS_V / JS_V when css/style.css or js/page.js change, so browsers load the
 """
 import os, re, html
 
-CSS_V, JS_V = 28, 4
+CSS_V, JS_V = 30, 4
 VB = '312 173 1157 616'          # logo box, from tools/logo-meta.json
 ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 TICK = '<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>'
@@ -341,6 +341,8 @@ def page(p, i):
     <div>
       <h4>Office</h4>
       <p class="foot-co"><b>Orryx Commodities L.L.C-FZ</b><br>104 Oxford Tower,<br>Business Bay, Dubai, U.A.E.</p>
+      <a class="foot-mail" href="mailto:info@orryxcommodities.com">info@orryxcommodities.com</a>
+      <a class="foot-mail foot-tel" href="tel:+971555601589">+971 55 560 1589</a>
     </div>
     <div><h4>Activities</h4>{foot_links}</div>
     <div><h4>Company</h4><a href="../#method">Method</a><a href="../#licence">Licence</a><a href="../#questions">Questions</a><a href="../#enquire">Enquire</a></div>

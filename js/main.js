@@ -3,7 +3,7 @@
   'use strict';
 
   // Set the company email here to switch the enquiry form on (opens the visitor's mail app).
-  var CONTACT_EMAIL = '';
+  var CONTACT_EMAIL = 'info@orryxcommodities.com';
 
   var doc = document.documentElement;
   var $ = function (s, r) { return (r || document).querySelector(s); };

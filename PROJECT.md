@@ -144,7 +144,7 @@ Eight pictures were generated on 20 November 2026 in ChatGPT (Chrome), in one ch
 
 - Live on GitHub Pages since 20 November 2026 (owner asked: "Commit, push, and deploy it on GitHub"). Every push to `main` goes live, so test locally first.
 - The pages still carry `noindex`, so search engines ignore this version while two versions are live. Remove that line (and add the Version 1 search files: JSON-LD, sitemap.xml, robots.txt, llms.txt) only if this version is chosen as the real site.
-- Still needed from the client: email, phone, domain. The enquiry form is not connected.
+- Email **info@orryxcommodities.com** and phone **+971 55 560 1589** added 30 Nov 2026 (owner): enquiry section, home question "Where is Orryx based", footer on every page; `CONTACT_EMAIL` in `js/main.js` is set, so "Send enquiry" opens the visitor's mail app addressed to that email (no server; nothing is stored). Still needed: the domain (the email suggests orryxcommodities.com, not confirmed).
 - Client to confirm our descriptive wording, as in Version 1.
 
 ## Changes 30 November 2026 (owner)
