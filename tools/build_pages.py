@@ -148,8 +148,8 @@ def page(p, i):
     faqs = '\n'.join('      <details class="qa glass reveal"%s><summary>%s<i></i></summary><p>%s</p></details>' % (' open' if n == 0 else '', e(q), e(a)) for n, (q, a) in enumerate(p['faqs']))
     cards = '\n'.join(
         '      <a class="other glass reveal" href="../%s/"><div class="shot"><img src="../assets/img/%s.webp" alt="%s" loading="lazy" width="1536" height="1024"></div>'
-        '<div class="other-body"><span class="code">%s</span><h3>%s</h3><p>%s</p><span class="more"><span>Open</span>%s</span></div></a>'
-        % (q['slug'], q['img'], e(q['alt']), q['code'], e(q['name']), e(q['question']), ARROW) for q in others)
+        '<div class="other-body"><h3>%s</h3><p>%s</p><span class="more"><span>Open</span>%s</span></div></a>'
+        % (q['slug'], q['img'], e(q['alt']), e(q['name']), e(q['question']), ARROW) for q in others)
     foot_links = ''.join('<a href="../%s/">%s</a>' % (q['slug'], e(q['name'])) for q in PAGES)
     return f'''<!doctype html>
 <html lang="en" data-theme="night">
@@ -214,7 +214,7 @@ def page(p, i):
   <div class="hero-bg" aria-hidden="true"><img src="../assets/img/{p['img']}.webp" alt="" width="1536" height="1024" fetchpriority="high"></div>
   <div class="hero-copy">
     <nav class="crumbs reveal" aria-label="Breadcrumb"><a href="../">Home</a><i>/</i><a href="../#activities">Activities</a><i>/</i><span>{e(p['name'])}</span></nav>
-    <p class="kicker reveal"><span class="code">{p['code']}</span>Licensed activity<span class="k-x"> · Meydan Free Zone · Dubai</span></p>
+    <p class="kicker reveal">Licensed activity<span class="k-x"> · Meydan Free Zone · Dubai</span></p>
     <h1 class="hero-title" id="heroTitle" aria-label="{e(p['name'])} in Dubai">
       <span class="line"><span>{e(p['words'][0])}</span></span>
       <span class="line"><span>{e(p['words'][1])}</span></span>

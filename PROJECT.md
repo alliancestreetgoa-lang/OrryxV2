@@ -85,7 +85,7 @@ No build step. Plain HTML, CSS and JavaScript.
 ## Sections (top to bottom)
 
 1. **Opening** — the exact logo draws itself in, then the page lifts away. Shown once per visit: coming back from a service page, or arriving on a link to a section, skips it.
-2. **Hero** — glass picture of the four services on an orange ribbon; headline "One continuous line from your question to a closed deal."; two buttons; four facts in a glass bar. The hero is always a dark scene, in every template.
+2. **Hero** — glass picture of the four services on an orange ribbon; headline "One continuous line from your question to a closed deal."; two buttons. (The four-facts glass bar — 4 activities / 2025 / L.L.C-FZ / days left — was removed at the owner's request on 30 Nov 2026.) The hero is always a dark scene, in every template.
 3. **Moving band** — the four activity names; speeds up with scrolling.
 4. **01 Start here** — "How does the business feel right now?" Four feelings (Stretched, Unsure, Exposed, Ready). Each one changes the quote, the answer and how the orb moves, and points to one licensed activity.
 5. **02 Licensed activities** — four glass cards that stack on top of each other while scrolling, each with its picture, a small moving diagram and a link to its service page.
@@ -146,3 +146,9 @@ Eight pictures were generated on 20 November 2026 in ChatGPT (Chrome), in one ch
 - The pages still carry `noindex`, so search engines ignore this version while two versions are live. Remove that line (and add the Version 1 search files: JSON-LD, sitemap.xml, robots.txt, llms.txt) only if this version is chosen as the real site.
 - Still needed from the client: email, phone, domain. The enquiry form is not connected.
 - Client to confirm our descriptive wording, as in Version 1.
+
+## Changes 30 November 2026 (owner)
+
+- Address everywhere is now 104 Oxford Tower, Business Bay, Dubai, U.A.E. (label "Address", not "Registered address").
+- Home: licence card removed; hero facts bar removed.
+- The orange activity-code pills (7020.00, 7020.11, 6619.14, 7490.02) removed everywhere: home feelings panel and activity cards, service-page top line and "other activities" cards. The codes still appear in the service-page licence cards and inside some question answers and page descriptions.

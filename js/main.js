@@ -61,7 +61,7 @@
     var apply = function () {
       panel.setAttribute('data-mood', key);
       $('#feelQuote').textContent = m[0]; $('#feelAnswer').textContent = m[1];
-      $('#feelCode').textContent = m[2]; $('#feelName').textContent = m[3];
+      $('#feelName').textContent = m[3];
       var fl = $('#feelLink'); if (fl) fl.setAttribute('href', m[4]);
     };
     if (hasGsap && !reduce) {
