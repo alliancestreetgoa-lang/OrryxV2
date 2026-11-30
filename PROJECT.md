@@ -152,3 +152,17 @@ Eight pictures were generated on 20 November 2026 in ChatGPT (Chrome), in one ch
 - Address everywhere is now 104 Oxford Tower, Business Bay, Dubai, U.A.E. (label "Address", not "Registered address").
 - Home: licence card removed; hero facts bar removed.
 - The orange activity-code pills (7020.00, 7020.11, 6619.14, 7490.02) removed everywhere: home feelings panel and activity cards, service-page top line and "other activities" cards. The codes still appear in the service-page licence cards and inside some question answers and page descriptions.
+
+## M&A becomes the main work (30 November 2026, owner)
+
+The owner said mergers and acquisitions (buying and selling companies) is now the primary function of the business, with the other licensed activities alongside. Changes:
+
+- Hero: "Selling a company. Buying one. Through to a closed deal." Second button "How a deal works" goes to the M&A section.
+- The old 04 Brokerage desk section is now **01 Mergers & acquisitions** and sits straight after the moving band (id stays `brokerage`, so old links still work). Four steps A–D: Prepare, Match, Negotiate, Close.
+- **Current mandate card (anonymous on purpose).** Source: the owner's file "2026-05-12_Projekt EL NIDO_Indikatives Angebot_v2.pdf" (in the owner's Downloads, a non-binding offer marked "Streng vertraulich"). The owner chose: no names, no figures; Orryx's role = intermediary (go-between) for both sides. Never add the company names, buyer name, people, places or any figure from that file, and never put the PDF in this repo (the repo is public).
+- Sections renumbered: 01 M&A, 02 Start here, 03 Licensed activities (M&A card first), 04 Method, 05 Licence, 06 Questions, 07 Enquire. Menu: M&A first, "Brokerage" link removed.
+- Questions: two added (who Orryx acts for; deals outside the UAE). Enquiry form: "Sell or buy" first and chosen by default (value "Mergers and acquisitions").
+- Service page `business-brokerage/` is now titled "Mergers & acquisitions" (folder name unchanged); four steps; extra question. Licence card there still says "Business brokerage activities" because that is the licence wording.
+- Lesson: `js/main.js` used `$('.flow')` for the Method line; the M&A section's SVG paths also have class `flow`, so once M&A moved above Method the line broke. It is now `$('div.flow')`.
+- Licence scope check: the deal company has about 60 staff, so it is a small or medium sized business, inside the 7490.02 wording.
+

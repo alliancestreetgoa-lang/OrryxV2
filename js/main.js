@@ -52,7 +52,7 @@
     stretched: ['“The business has grown, but every decision still lands on my desk.”', 'We look at how the business is organised and run, and help it work without you in every room.', '7020.00', 'Management consultancy', 'management-consultancy/'],
     unsure: ['“There are three good directions and one budget. I cannot see which comes first.”', 'We set out the real options, recommend a direction and put the steps in the order they should happen.', '7020.11', 'Strategy advisory', 'strategy-advisory/'],
     exposed: ['“Sales look fine, yet cash is tight, and I cannot see why.”', 'We read what the business earns, needs and can afford, and explain it in plain language.', '6619.14', 'Financial consultancy', 'financial-consultancy/'],
-    ready: ['“It is time to buy a business. Or it is time to sell mine.”', 'We arrange the purchase and sale of small and medium sized businesses and professional practices. Not real estate brokerage.', '7490.02', 'Business brokerage', 'business-brokerage/']
+    ready: ['“It is time to buy a business. Or it is time to sell mine.”', 'We arrange the sale and purchase of small and medium sized companies and professional practices, as the intermediary between seller and buyer. Not real estate brokerage.', '7490.02', 'Mergers & acquisitions', 'business-brokerage/']
   };
   var panel = $('#feelPanel');
   function showMood(key, tab) {
@@ -82,7 +82,7 @@
   /* ---------- enquiry form ---------- */
   var form = $('#enqForm');
   (function () {   // service pages link here with ?about=management | strategy | finance | brokerage
-    var m = /[?&]about=([a-z]+)/.exec(location.search), map = { management: 'Management consultancy', strategy: 'Strategy advisory', finance: 'Financial consultancy', brokerage: 'Business brokerage' };
+    var m = /[?&]about=([a-z]+)/.exec(location.search), map = { management: 'Management consultancy', strategy: 'Strategy advisory', finance: 'Financial consultancy', brokerage: 'Mergers and acquisitions' };
     if (!m || !map[m[1]] || !form) return;
     $$('input[name="topic"]', form).forEach(function (r) { r.checked = r.value === map[m[1]]; });
   })();
@@ -109,7 +109,7 @@
   });
 
   /* ---------- method line (same idea as Version 1): a gentle S-curve down the middle of the five steps ---------- */
-  var flow = $('.flow'), flowSvg = $('.flow-line'), flowFg = $('#flowPath'), flowBg = flowSvg ? $('.flow-bg', flowSvg) : null, flowLen = 0, flowP = { p: 1 };
+  var flow = $('div.flow'), flowSvg = $('.flow-line'), flowFg = $('#flowPath'), flowBg = flowSvg ? $('.flow-bg', flowSvg) : null, flowLen = 0, flowP = { p: 1 };
   function layoutFlow() {
     if (!flow || !flowFg) return;
     var h = flow.offsetHeight, c = 60, a = innerWidth < 900 ? 16 : 48;   // a = how far the line swings to each side

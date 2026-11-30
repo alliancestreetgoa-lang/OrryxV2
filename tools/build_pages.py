@@ -8,7 +8,7 @@ Raise CSS_V / JS_V when css/style.css or js/page.js change, so browsers load the
 """
 import os, re, html
 
-CSS_V, JS_V = 24, 4
+CSS_V, JS_V = 27, 4
 VB = '312 173 1157 616'          # logo box, from tools/logo-meta.json
 ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 TICK = '<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>'
@@ -18,7 +18,7 @@ FIVE_STEPS = [
     ('Diagnose', 'We examine how the business is run and how the numbers behave.'),
     ('Design', 'We set out the options, a recommended strategy and the plan.'),
     ('Deliver', 'We stay alongside management while the plan is carried out.'),
-    ('Transact', 'When buying or selling is the right move, our brokerage desk arranges the deal.'),
+    ('Transact', 'When buying or selling is the right move, our M&A desk arranges the deal.'),
 ]
 
 PAGES = [
@@ -93,30 +93,32 @@ PAGES = [
         ],
     ),
     dict(
-        slug='business-brokerage', key='brokerage', code='7490.02', name='Business brokerage',
-        words=('Business', 'brokerage'), img='brokerage', alt='Two glass hands meeting in a handshake',
-        title='Business Brokerage in Dubai: Buy or Sell an SME | Orryx',
-        desc='Business brokerage from Orryx Commodities L.L.C-FZ, Dubai: arranging the purchase and sale of small and medium sized businesses. Not real estate. Activity 7490.02.',
-        lead='Arranging the purchase and sale of small and medium sized businesses, including professional practices.',
-        question='Is it time to buy a business, or sell this one?',
+        slug='business-brokerage', key='brokerage', code='7490.02', name='Mergers & acquisitions',
+        words=('Mergers &', 'acquisitions'), img='brokerage', alt='Two glass hands meeting in a handshake',
+        title='Mergers and Acquisitions in Dubai: Sell or Buy a Company | Orryx',
+        desc='Mergers and acquisitions from Orryx Commodities L.L.C-FZ, Dubai: arranging the sale and purchase of small and medium sized companies, as the intermediary between seller and buyer. Licensed business brokerage, not real estate. Activity 7490.02.',
+        lead='Our main work: arranging the sale and purchase of small and medium sized companies and professional practices, as the intermediary between seller and buyer.',
+        question='Is it time to sell the company, or to buy one?',
         covers=[
-            ('Preparing a business for sale', 'Position the business, organise the information and agree what a good outcome looks like.'),
-            ('Finding and introducing buyers or sellers', 'Identify suitable counterparties and make confidential introductions.'),
-            ('Supporting negotiation and terms', 'A steady hand between the two sides while price and terms are worked out.'),
-            ('Coordinating the path to completion', 'Keep the steps moving in order, from agreed terms through to completion.'),
+            ('Preparing a company for sale', "Understand the company and the owners' goals, organise the information buyers will ask for and agree what a good outcome looks like."),
+            ('Finding and introducing buyers or sellers', 'Find suitable buyers or companies to buy, and make confidential introductions.'),
+            ('Negotiating the terms', "A steady hand between the two sides on the price, how and when it is paid, and the owners' role after the sale."),
+            ('Due diligence and completion', 'Coordinate due diligence and the work of the lawyers and accountants on both sides through to signing and completion.'),
         ],
-        signs=['An owner is thinking about exit or retirement.', 'A professional practice needs a successor.', 'An entrepreneur would rather buy than start from zero.', 'An investor is looking for an established business.'],
+        signs=['An owner is thinking about exit, retirement or a partner to grow with.', 'A buyer group wants to add a specialist company.', 'A professional practice needs a successor.', 'An investor is looking for an established business.'],
         how_title='From first conversation to completion.',
         steps=[
-            ('Prepare', 'Position the business, organise the information and agree what a good outcome looks like.'),
-            ('Match', 'Identify suitable counterparties and make confidential introductions.'),
-            ('Arrange', 'Support the negotiation and coordinate the steps through to completion.'),
+            ('Prepare', "Understand the company and the owners' goals, and organise the information buyers will ask for."),
+            ('Match', 'Find suitable buyers or companies to buy, and make confidential introductions.'),
+            ('Negotiate', "Help both sides reach terms: the price, how and when it is paid, and the owners' role after the sale."),
+            ('Close', 'Coordinate due diligence, the lawyers and the accountants through to signing and completion.'),
         ],
         activity='Business brokerage activities', activity_ar='انشطة السمسرة التجارية',
         notes=['Licensed scope: business brokerage of small and medium sized businesses and professional practices. It does not include real estate brokerage.'],
-        faq_title='Business brokerage, answered plainly.',
+        faq_title='Mergers and acquisitions, answered plainly.',
         faqs=[
-            ('What does a business broker do?', 'A business broker arranges the purchase and sale of businesses. Orryx prepares a business for sale, finds and introduces buyers or sellers, supports the negotiation of terms and coordinates the steps through to completion.'),
+            ('What does Orryx do in a merger or acquisition?', 'Orryx arranges the sale and purchase of companies. It prepares the company for sale, finds and introduces buyers or sellers, helps the two sides reach terms and coordinates due diligence and the steps through to completion.'),
+            ('Who does Orryx act for?', 'Orryx works as the intermediary between the seller and the buyer, and both sides know this role from the start. Its current mandate is the sale of a German IT services company to a strategic buyer group; names and figures are confidential.'),
             ("Who is Orryx's business brokerage for?", 'For sellers who own small and medium sized businesses or professional practices, and for buyers: entrepreneurs and investors looking to acquire an established business.'),
             ('Does Orryx broker real estate?', 'No. The licensed activity (7490.02, business licence 2538901.01, Meydan Free Zone, Dubai) covers arranging the purchase and sale of small and medium sized businesses, including professional practices. It does not include real estate brokerage.'),
         ],
@@ -140,7 +142,8 @@ THEMES = ('<button class="theme-dot" data-set-theme="night" aria-label="Night th
 
 
 def page(p, i):
-    others = [q for q in PAGES if q is not p]
+    ordered = PAGES[-1:] + PAGES[:-1]          # M&A (business brokerage) first: the main work since 30 Nov 2026
+    others = [q for q in ordered if q is not p]
     covers = '\n'.join('      <article class="cover glass reveal"><span class="cover-n">%02d</span><h3>%s</h3><p>%s</p></article>' % (n + 1, e(t), e(x)) for n, (t, x) in enumerate(p['covers']))
     signs = '\n'.join('      <li class="sign glass reveal">%s<span>%s</span></li>' % (TICK, e(s)) for s in p['signs'])
     steps = '\n'.join('        <li class="step" data-step><div class="step-n">%d</div><div class="step-c glass"><h3>%s</h3><p>%s</p></div></li>' % (n + 1, e(t), e(x)) for n, (t, x) in enumerate(p['steps']))
@@ -150,7 +153,7 @@ def page(p, i):
         '      <a class="other glass reveal" href="../%s/"><div class="shot"><img src="../assets/img/%s.webp" alt="%s" loading="lazy" width="1536" height="1024"></div>'
         '<div class="other-body"><h3>%s</h3><p>%s</p><span class="more"><span>Open</span>%s</span></div></a>'
         % (q['slug'], q['img'], e(q['alt']), e(q['name']), e(q['question']), ARROW) for q in others)
-    foot_links = ''.join('<a href="../%s/">%s</a>' % (q['slug'], e(q['name'])) for q in PAGES)
+    foot_links = ''.join('<a href="../%s/">%s</a>' % (q['slug'], e(q['name'])) for q in ordered)
     return f'''<!doctype html>
 <html lang="en" data-theme="night">
 <head>
@@ -194,10 +197,10 @@ def page(p, i):
 <header class="nav glass" id="nav">
   <a class="brand" href="../" aria-label="Orryx Commodities, home">{LOGO % ''}</a>
   <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="../#brokerage">M&amp;A</a>
     <a href="../#feel">Start here</a>
     <a href="../#activities" class="is-active" aria-current="true">Activities</a>
     <a href="../#method">Method</a>
-    <a href="../#brokerage">Brokerage</a>
     <a href="../#licence">Licence</a>
     <a href="../#questions">Questions</a>
   </nav>
@@ -336,7 +339,7 @@ def page(p, i):
 <footer class="foot">
   <div class="wrap foot-grid">
     <div>
-      <h4>Registered office</h4>
+      <h4>Office</h4>
       <p class="foot-co"><b>Orryx Commodities L.L.C-FZ</b><br>104 Oxford Tower,<br>Business Bay, Dubai, U.A.E.</p>
     </div>
     <div><h4>Activities</h4>{foot_links}</div>
