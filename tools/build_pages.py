@@ -290,7 +290,7 @@ def page(p, i):
           <div><dt>Company</dt><dd>Orryx Commodities L.L.C-FZ</dd></div>
           <div><dt>Licence number</dt><dd>2538901.01</dd></div>
           <div><dt>Licence valid to</dt><dd>16 October 2027</dd></div>
-          <div><dt>Registered address</dt><dd>Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, U.A.E.</dd></div>
+          <div><dt>Address</dt><dd>104 Oxford Tower, Business Bay, Dubai, U.A.E.</dd></div>
         </dl>
       </div>
     </div>
@@ -337,7 +337,7 @@ def page(p, i):
   <div class="wrap foot-grid">
     <div>
       <h4>Registered office</h4>
-      <p class="foot-co"><b>Orryx Commodities L.L.C-FZ</b><br>Meydan Grandstand, 6th floor, Meydan Road,<br>Nad Al Sheba, Dubai, U.A.E.</p>
+      <p class="foot-co"><b>Orryx Commodities L.L.C-FZ</b><br>104 Oxford Tower,<br>Business Bay, Dubai, U.A.E.</p>
     </div>
     <div><h4>Activities</h4>{foot_links}</div>
     <div><h4>Company</h4><a href="../#method">Method</a><a href="../#licence">Licence</a><a href="../#questions">Questions</a><a href="../#enquire">Enquire</a></div>

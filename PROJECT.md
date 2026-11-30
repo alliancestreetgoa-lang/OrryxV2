@@ -52,7 +52,7 @@ Type: **Montserrat** for headings and labels (the closest web font to the logo's
 | Company type | Limited Liability Company |
 | Manager | Stallone Dominic Shaikh |
 | Issued / valid to | 17/10/2025 → 16/10/2027 |
-| Address | Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, U.A.E. |
+| Address shown on the site | 104 Oxford Tower, Business Bay, Dubai, U.A.E. (owner, 30 Nov 2026; replaced the licence address Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba everywhere, and the label "Registered address" became "Address") |
 
 Licensed activities: 7020.00 management consultancy, 7020.11 strategy advisory, 6619.14 financial consultancy (activity authorisation issued 18/11/2026), 7490.02 business brokerage of small and medium sized businesses including professional practices, **not real estate brokerage**.
 
