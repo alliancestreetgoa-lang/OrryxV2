@@ -167,7 +167,7 @@ def page(p, i):
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(p['title'])}">
 <meta property="og:description" content="{e(p['desc'])}">
-<meta property="og:image" content="https://alliancestreetgoa-lang.github.io/OrryxV2/assets/img/og.png">
+<meta property="og:image" content="https://orryxcommodities.com/assets/img/og.png">
 <link rel="icon" type="image/png" href="../assets/img/favicon.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
