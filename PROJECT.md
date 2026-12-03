@@ -4,8 +4,9 @@ A second, completely different design for the same client. Version 1 stays as it
 
 - **Local folder:** `~/orryx-v2`
 - **Local preview:** `cd ~/orryx-v2 && python3 -m http.server 5300` → http://localhost:5300/
-- **Live site:** https://orryxcommodities.com (custom domain from 3 Dec 2026; GitHub Pages, `CNAME` file in the repo root). Old address https://alliancestreetgoa-lang.github.io/OrryxV2/ forwards to it.
-- **Domain DNS:** registered at AE Server (my.aeserver.com, nameservers ns170/ns171.aeserver.com). The domain's main address records point to GitHub Pages (185.199.108-111.153). Email (MX `mail.orryxcommodities.com` → 84.16.234.35, SPF TXT) is separate; never touch it. Before 3 Dec the domain showed an older WordPress site at 82.25.125.160; putting that A record back undoes the switch.
+- **Live site:** https://orryxcommodities.com on **Netlify** (site `orryxcommodities`, team alliancestreetgoa, linked to this repo: every push to `main` deploys; no build command, publishes the repo root). Backup address https://orryxcommodities.netlify.app. Moved from GitHub Pages on 3 Dec 2026 at the owner's request (GitHub's certificate was stuck).
+- **Domain DNS:** registered at AE Server (my.aeserver.com). Nameservers changed 3 Dec 2026 to Netlify DNS: dns1–dns4.p04.nsone.net. Records are edited in Netlify (Domains → orryxcommodities.com), not in cPanel any more. Email still lives on the AE Server email plan: MX `mail.orryxcommodities.com`, and mail/webmail/ftp/cpanel/whm/webdisk/cpcalendars/cpcontacts → 84.16.234.35, plus SPF, DMARC and DKIM (`default._domainkey`) TXT, all copied exactly into Netlify DNS. If AE Server ever changes the email server or DKIM key, update it in Netlify. To undo: set the nameservers back to ns170/ns171.aeserver.com (that zone still exists in cPanel; its A records point to GitHub Pages). Before 3 Dec the domain showed an older WordPress site at 82.25.125.160.
+- GitHub Pages is still switched on with the custom domain, so https://alliancestreetgoa-lang.github.io/OrryxV2/ forwards visitors to orryxcommodities.com.
 - **Repo:** https://github.com/alliancestreetgoa-lang/OrryxV2 (public since 20 November 2026, because GitHub Pages needs a public repo on this plan; **push to `main` = deploy**, the live site updates in about a minute)
 - **Built:** 20 November 2026
 
@@ -143,7 +144,7 @@ Eight pictures were generated on 20 November 2026 in ChatGPT (Chrome), in one ch
 
 ## Open items
 
-- Live on GitHub Pages since 20 November 2026 (owner asked: "Commit, push, and deploy it on GitHub"). Every push to `main` goes live, so test locally first.
+- Live on GitHub Pages from 20 November 2026; on Netlify from 3 December 2026. Every push to `main` goes live, so test locally first.
 - The pages still carry `noindex`, so search engines ignore this version while two versions are live. Remove that line (and add the Version 1 search files: JSON-LD, sitemap.xml, robots.txt, llms.txt) only if this version is chosen as the real site.
 - Email **info@orryxcommodities.com** and phone **+971 55 560 1589** added 30 Nov 2026 (owner): enquiry section, home question "Where is Orryx based", footer on every page; `CONTACT_EMAIL` in `js/main.js` is set, so "Send enquiry" opens the visitor's mail app addressed to that email (no server; nothing is stored). Domain orryxcommodities.com connected 3 Dec 2026 (owner).
 - Client to confirm our descriptive wording, as in Version 1.
